@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Respons Pertama</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icons">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" 
+    integrity="sha512-PgQMlq+nqFLV4ylk1gwUOgm6CtIIXkKwaIHp/PAIWHzig/lKZSEGKEysh0TCVbHJXCLN7WetD8TFecIky75ZfQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="background">
+        <nav class="navbar">
+            <a href="#" class="logo"><img src="img/logo.png" alt=""></a>
+            <div class="navbar-items h-class">
+                <ul class="nav v-class">
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">PANDUAN</a></li>
+                    <li><a href="#">PENCEGAHAN</a></li>
+                    <li><a href="#">NOMOR DARURAT</a></li>
+                </ul>
+            </div>
+            <div class="burger">&#9776</div>
+        </nav>
+        <!-- _________main-sec -->
+        <div class="main">
+            <div class="text-box">
+                 <h1>Pertolongan Pertama, Langkah Awal Menyelamatkan Nyawa</h1>
+                 <p>Kami hadir dengan misi untuk meningkatkan kesadaran dan pengetahuan masyarakat 
+                    tentang pentingnya pertolongan pertama dalam situasi darurat. 
+                    Di dunia yang serba cepat ini, 
+                    kemampuan memberikan pertolongan pertama 
+                    bisa menjadi perbedaan antara hidup dan mati.</p>
+            </div>
+        </div>
+    </section>
+    <!-- ____________services -->
+    <section class="services">
+        <h1 class="heading">Panduan Gawat Darurat</h1>
+        <div class="row">
+
+            <div class="box1">
+                <i class="fas fa-tooth"></i>
+                <h2>Patah tulang</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p> 
+                <button id="btnVideo" class="btn">Video</button>
+
+                <div id="videoContainer" style="display:none; margin-top: 15px;">
+                <iframe id="ytVideo" width="100%" height="315" frameborder="0" allowfullscreen></iframe>
+                </div>
+
+
+                <script>
+                document.getElementById("btnVideo").addEventListener("click", function () {
+
+                const videoContainer = document.getElementById("videoContainer");
+                const ytVideo = document.getElementById("ytVideo");
+
+
+                ytVideo.src = "https://www.youtube.com/embed/sUdN5btA1Zg";
+
+                videoContainer.style.display = "block";
+                });
+                </script>
+
+
+            </div>
+            <div class="box1">
+                <i class="fas fa-user-nurse"></i>
+                <h2>Tersengat Listrik</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="" class="btn btn1">video</a>
+            </div>
+            <div class="box1">
+                <i class="fas fa-tablets"></i>
+                <h2>Pendarahan</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button id="btnVideo" class="btn">Video</button>
+
+                <div id="videoContainer" style="display:none; margin-top: 15px;">
+                <iframe id="ytVideo" width="100%" height="315" frameborder="0" allowfullscreen></iframe>
+                </div>
+
+
+                <script>
+                document.getElementById("btnVideo").addEventListener("click", function () {
+
+                const videoContainer = document.getElementById("videoContainer");
+                const ytVideo = document.getElementById("ytVideo");
+
+
+                ytVideo.src = "https://www.youtube.com/embed/dKj5LAKczPyg";
+
+                videoContainer.style.display = "block";
+                });
+                </script>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="box1">
+                <i class="fas fa-prescription-bottle"></i>
+                <h2>Tenggelam</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="" class="btn btn1">video</a>
+            </div>
+            <div class="box1">
+                <i class="fas fa-x-ray"></i>
+                <h2>Gigitan ular</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="" class="btn btn1">video</a>
+            </div>
+            <div class="box1">
+                <i class="fas fa-eye"></i>
+                <h2>Jatuh Pingsan</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="" class="btn btn1">video</a>
+            </div>
+        </div>
+    </section>
+    <!-- __________Cara Pencegahan -->
+    <section class="quality">
+        <h1 class="heading">Cara Pencegahan</h1>
+       <div class="row">
+
+            <div class="box1">
+                <i class="fas fa-tooth"></i>
+                <h2>Patah tulang</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="box1">
+                <i class="fas fa-tooth"></i>
+                <h2>Tersengat listrik</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="box1">
+                <i class="fas fa-tooth"></i>
+                <h2>Pendarahan</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+         </div>
+    </section>
+    <!-- _______________footer -->
+    <footer>
+        <div class="footer-sec">
+            <div class="sec">
+                <div class="f_box">
+                    <h2>contact</h2>
+                    <p>email</p>
+                    <p>youtube</p>
+                    <p>facebook</p>
+                    <p>twitter</p>
+                </div>
+                <div class="f_box">
+                    <h2>departments</h2>
+                    <p>radiology</p>
+                    <p>pharmocology</p>
+                    <p>pathology</p>
+                    <p>anatomy</p>
+                </div>
+            </div>
+
+            <div class="sec">
+                <div class="f_box">
+                    <h2>address</h2>
+                    <p>near garden town lahore,<br> block 4</p>
+                    <p>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-snapchat"></i>
+                        <i class="fab fa-whatsapp"></i>
+                    </p>
+                </div>
+                <div class="f_box">
+                    <h2>other facilities</h2>
+                    <p>24/7 services</p>
+                    <p>quality control</p>
+                    <p>full cycle medical care</p>
+                </div>
+            </div>
+        </div>
+        <p class="para">copyright @ AnnaCodingCorner</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
